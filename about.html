@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - FreshMart Superstore</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="script.js" defer></script>
+    <script src="components/navbar.js" defer></script>
+    <script src="components/footer.js" defer></script>
+</head>
+<body class="bg-white font-sans">
+    <freshmart-navbar></freshmart-navbar>
+
+    <!-- About Hero -->
+    <section class="relative py-20 bg-green-600 overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-30"></div>
+        <img src="http://static.photos/office/1200x630/51" alt="FreshMart Team" class="w-full h-full object-cover">
+        <div class="relative max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Our Story</h1>
+            <p class="text-xl text-white max-w-3xl mx-auto">From a small family business to your favorite neighborhood supermarket</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h2 class="text-3xl font-bold text-green-800 mb-6">Who We Are</h2>
+                    <p class="text-gray-600 mb-4">Founded in 1995, FreshMart Superstore began as a small family-owned grocery store with a simple mission: to provide fresh, high-quality products at affordable prices.</p>
+                    <p class="text-gray-600 mb-4">What started as a single location has grown into a beloved chain of supermarkets serving communities across the region, while still maintaining our family values and commitment to excellence.</p>
+                    <p class="text-gray-600">Today, we're proud to be your trusted source for everyday groceries, specialty items, and exceptional customer service.</p>
+                </div>
+                <div class="rounded-lg overflow-hidden shadow-lg">
+                    <img src="http://static.photos/office/640x360/52" alt="Our Store" class="w-full h-auto">
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                <div class="order-last lg:order-first">
+                    <div class="rounded-lg overflow-hidden shadow-lg">
+                        <img src="http://static.photos/people/640x360/53" alt="Our Team" class="w-full h-auto">
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold text-green-800 mb-6">Our Team</h2>
+                    <p class="text-gray-600 mb-4">At FreshMart, our team is our greatest asset. From our knowledgeable produce specialists to our friendly cashiers, every employee shares our passion for quality and service.</p>
+                    <p class="text-gray-600 mb-4">We invest in ongoing training and development to ensure our staff can provide expert advice and personalized recommendations to help you make the best choices for your family.</p>
+                    <p class="text-gray-600">Many of our team members have been with us for over a decade, building relationships with our customers that go beyond just transactions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="py-16 bg-green-50 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-green-800 mb-12 text-center">Our Mission & Values</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="award" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-green-800 mb-3">Quality First</h3>
+                    <p class="text-gray-600">We source only the freshest, highest-quality products from trusted suppliers and local farmers.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="heart" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-green-800 mb-3">Customer Care</h3>
+                    <p class="text-gray-600">Your satisfaction is our priority. We go above and beyond to ensure every shopping experience is exceptional.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="globe" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-green-800 mb-3">Community Focus</h3>
+                    <p class="text-gray-600">We're committed to supporting local businesses, charities, and initiatives that make our communities stronger.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Freshness Promise -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-green-800 mb-4">Our Freshness Promise</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">We stand behind the quality of every product we sell with our 100% satisfaction guarantee.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-green-100 text-center">
+                    <i data-feather="check-circle" class="w-10 h-10 text-green-600 mx-auto mb-4"></i>
+                    <h3 class="font-semibold text-green-800 mb-2">Daily Deliveries</h3>
+                    <p class="text-gray-600 text-sm">Fresh produce delivered daily from local farms</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-green-100 text-center">
+                    <i data-feather="clock" class="w-10 h-10 text-green-600 mx-auto mb-4"></i>
+                    <h3 class="font-semibold text-green-800 mb-2">Quick Turnaround</h3>
+                    <p class="text-gray-600 text-sm">Products restocked multiple times throughout the day</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-green-100 text-center">
+                    <i data-feather="eye" class="w-10 h-10 text-green-600 mx-auto mb-4"></i>
+                    <h3 class="font-semibold text-green-800 mb-2">Rigorous Inspection</h3>
+                    <p class="text-gray-600 text-sm">Every item checked for quality before hitting shelves</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-green-100 text-center">
+                    <i data-feather="refresh-cw" class="w-10 h-10 text-green-600 mx-auto mb-4"></i>
+                    <h3 class="font-semibold text-green-800 mb-2">No Questions Asked</h3>
+                    <p class="text-gray-600 text-sm">Easy returns if you're not completely satisfied</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <freshmart-footer></freshmart-footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

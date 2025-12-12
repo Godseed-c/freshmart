@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - FreshMart Superstore</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="script.js" defer></script>
+    <script src="components/navbar.js" defer></script>
+    <script src="components/footer.js" defer></script>
+</head>
+<body class="bg-white font-sans">
+    <freshmart-navbar></freshmart-navbar>
+
+    <!-- Services Hero -->
+    <section class="relative py-20 bg-green-600 overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-30"></div>
+        <img src="http://static.photos/office/1200x630/81" alt="FreshMart Services" class="w-full h-full object-cover">
+        <div class="relative max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Our Services</h1>
+            <p class="text-xl text-white max-w-3xl mx-auto">Going beyond just groceries to serve you better</p>
+        </div>
+    </section>
+
+    <!-- Services Content -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="flex items-start mb-6">
+                        <div class="bg-green-100 w-14 h-14 rounded-full flex items-center justify-center mr-6">
+                            <i data-feather="truck" class="w-6 h-6 text-green-600"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-green-800 mb-2">Home Delivery</h2>
+                            <p class="text-gray-600">Get your groceries delivered straight to your door with our fast and reliable service.</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 pl-20">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Same-day delivery available for orders placed before 2pm</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Contactless delivery option</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Real-time order tracking</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">No delivery fee for orders over $50</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="flex items-start mb-6">
+                        <div class="bg-green-100 w-14 h-14 rounded-full flex items-center justify-center mr-6">
+                            <i data-feather="credit-card" class="w-6 h-6 text-green-600"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-green-800 mb-2">Loyalty Program</h2>
+                            <p class="text-gray-600">Earn rewards every time you shop with our FreshPoints loyalty program.</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 pl-20">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">1 point for every $1 spent</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">100 points = $5 discount</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Double points on special promotions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Birthday bonus points</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="flex items-start mb-6">
+                        <div class="bg-green-100 w-14 h-14 rounded-full flex items-center justify-center mr-6">
+                            <i data-feather="package" class="w-6 h-6 text-green-600"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-green-800 mb-2">Bulk Orders</h2>
+                            <p class="text-gray-600">Special discounts and services for large quantity purchases.</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 pl-20">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Wholesale pricing for businesses</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Customized bulk packaging</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Scheduled recurring deliveries</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Dedicated account manager</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <div class="flex items-start mb-6">
+                        <div class="bg-green-100 w-14 h-14 rounded-full flex items-center justify-center mr-6">
+                            <i data-feather="gift" class="w-6 h-6 text-green-600"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-green-800 mb-2">Gift Cards</h2>
+                            <p class="text-gray-600">The perfect present for friends and family who love fresh food.</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 pl-20">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Available in any denomination from $10-$500</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">No expiration date</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Redeemable in-store and online</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-green-600 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Custom designs available for corporate gifts</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Additional Services -->
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-green-800 mb-4">More Ways We Serve You</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Discover our additional services designed to make your shopping experience even better.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="calendar" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-green-800 mb-3">Meal Planning</h3>
+                    <p class="text-gray-600">Weekly meal plans with shopping lists to make healthy eating easy.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="scissors" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-green-800 mb-3">Butcher Service</h3>
+                    <p class="text-gray-600">Custom cuts and preparations from our expert butchers.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="users" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-green-800 mb-3">Corporate Accounts</h3>
+                    <p class="text-gray-600">Special programs for businesses, schools, and organizations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Signup -->
+    <section class="py-16 bg-green-50 px-4">
+        <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="md:flex">
+                <div class="md:w-1/2 bg-green-600 p-8 text-white">
+                    <h2 class="text-2xl font-bold mb-4">Ready to Get Started?</h2>
+                    <p class="mb-6">Sign up for any of our services today and enjoy the convenience of premium grocery shopping.</p>
+                    <div class="flex items-center">
+                        <i data-feather="phone" class="w-6 h-6 mr-3"></i>
+                        <div>
+                            <p class="font-semibold">Have questions?</p>
+                            <p class="text-lg">(123) 456-7890</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 p-8">
+                    <h3 class="text-xl font-bold text-green-800 mb-6">Service Inquiry Form</h3>
+                    <form>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="name">Full Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="email">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2" for="service">Service Interested In</label>
+                            <select id="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                <option>Home Delivery</option>
+                                <option>Loyalty Program</option>
+                                <option>Bulk Orders</option>
+                                <option>Gift Cards</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <freshmart-footer></freshmart-footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
